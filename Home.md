@@ -17,7 +17,7 @@ This project will demonstrate the usage of the use of a user-defined service `Pr
 
 The project contains two separate vault packages (VPK) in the `deploy-vpk` directory with the necessary Objects, Triggers and Messages required for this project.
 
-1.  Clone or download the sample Maven project [vSDK User Defined Service Sample project](https://gitlab.com/veeva/vsdk-user-defined-service-sample) from Gitlab.
+1.  Clone or download the sample Maven project [vSDK User Defined Service Sample project](https://github.com/veeva/vsdk-user-defined-service-sample) from Github.
 2.  Run through the [Getting Started](https://developer.veevavault.com/sdk/#getting-started) guide to setup your development environment.
 3.  Log in to your vault and navigate to **Admin > Deployment > Inbound Packages** and click **Import**:
 4.  Locate and select the following file in your downloaded project file:
